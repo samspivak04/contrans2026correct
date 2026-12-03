@@ -3,4 +3,7 @@ requests==2.34.2
 numpy==2.5.2
 plotly==7.0.0
 dash==4.4.1
-
+sqlalchemy
+psycopg[binary]
+gunicorn
+dash-bootstrap-components
