@@ -58,7 +58,9 @@ class contrans:
         params = {'format': 'json', 'api_key': self.congresskey} 
 
         r = requests.get(root + endpoint, headers = self.headers, params = params)
-        myjson = json.loads(r.text)['member']
+        myjson = json.loads(r.text)
+        print(myjson)
+        myjson = myjson['member']
         terms = myjson['terms'] 
         terms = pd.DataFrame(terms)
         terms['bioguide_id'] = bioguide_id
